@@ -1,0 +1,139 @@
+body{
+    padding: 0;
+    margin: 0;
+    padding-top: 0px;
+}
+
+.intro{
+  
+  background-image: url("images/izmir.png");
+  background-size: cover;
+  background-position: center;
+  height: 400px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.intro-title{
+  color: white;
+  font-size: 36px;
+  text-align: center;
+  margin: 0px;
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 10px 0;
+  width: 200px;
+  margin: 0 auto;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+  border-radius:5px;
+  border: 2px solid rgb(0, 0, 0);
+
+}
+.intro-text{
+  color: white;
+  font-size: 18px;
+  text-align: center;
+  margin-top: 20px;
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 10px;
+  width: 500px;
+  margin: 0 auto;
+  margin-top: 50px;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
+  border-radius:5px;
+  border: 2px solid rgb(0, 0, 0);   
+}
+
+.activities{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 50px;
+}
+
+
+.activities-title{
+    font-size: 24px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.activities-title:hover{
+    color: rgb(119, 33, 33);
+    transition: color 0.3s ease;
+}
+.content{
+  color: rgb(31, 25, 25);
+  font-size: 16px;
+  text-align: center;
+  padding: 10px;
+  background-color: rgba(211, 217, 241, 0.8);
+
+
+}      
+.activity-image{
+  
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid rgb(1, 36, 57);
+}
+.activity-image:hover{
+    transform: scale(1.1);
+    transition: transform 0.3s ease;
+}
+
+.tour-guide{
+  Padding: 20px;
+    margin-top: 0px;
+    text-align: center;
+    background-color: rgba(191, 246, 190, 0.8); 
+    color: rgb(6, 37, 1);
+    text-shadow: 1px 1px 3px rgba(255, 255, 255, 0.7);
+
+}
+.tour-guide-title{
+    font-size: 24px;
+    margin-bottom: 10px;
+    
+}
+.guide-image{
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid rgb(1, 36, 57);
+}
+.guide-image:hover{
+    transform: scale(1.1);
+   transition: transform 0.3s ease; }
+
+   .guide-card{
+    display: inline-block;
+    width: 400px;
+    margin: 10px;
+    padding: 10px;
+    background-color: rgba(255, 255, 255, 0.8);
+    border-radius: 10px;
+    border: 2px solid rgb(1, 36, 57);
+    text-align: center;
+    }
+
+.guide-intro{
+    display: flex;
+    
+} 
+.guide-description{
+    margin-left: 20px;
+    margin-top: 20px;
+    text-align: left;
+    color: rgb(6, 37, 1);
+    text-shadow: 1px 1px 3px rgba(255, 255, 255, 0.7);
+    justify-content: center;
+    width: 200px;
+}
+.tour-guide-title{
+    font-size: 24px;
+    margin-bottom: 30px;
+    text-align: center;
+    text-shadow: 2px 2px 2px rgba(45, 112, 51, 0.7);
+}
